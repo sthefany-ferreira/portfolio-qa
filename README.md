@@ -8,7 +8,7 @@ Este repositório reúne meus projetos práticos de **testes de software**. Aqui
 
 ---
 
-# Projetos
+## Projetos
 
 | # | Projeto | O que tem | Status |
 | 1 | [Testes manuais – SauceDemo](./01-saucedemo-testes-manuais) | Plano de teste, cenários, casos de teste e relatório de bugs de um e-commerce | 🚧 Em andamento |
